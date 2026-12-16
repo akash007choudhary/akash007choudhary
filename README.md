@@ -159,40 +159,68 @@ I have a foundation in full-stack web development and enjoy turning ideas into p
 
 <table width="100%">
 <tr>
-<td>
+<td width="50%" valign="top">
 
-### 🏡 Wanderlust — Travel Listing Web Application
+<h3>🏡 Wanderlust — Travel Listing Web Application</h3>
 
 A full-stack web application for exploring and managing travel listings.
 
-**Tech Stack**
+<strong>Tech Stack</strong><br><br>
 
-<img src="https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=339933" alt="Node.js"/>
-<img src="https://img.shields.io/badge/Express.js-161b22?style=flat-square&logo=express&logoColor=white" alt="Express.js"/>
-<img src="https://img.shields.io/badge/MongoDB-161b22?style=flat-square&logo=mongodb&logoColor=47A248" alt="MongoDB"/>
-<img src="https://img.shields.io/badge/Mongoose-161b22?style=flat-square&logo=mongoose&logoColor=880000" alt="Mongoose"/>
-<img src="https://img.shields.io/badge/EJS-161b22?style=flat-square&logo=ejs&logoColor=B4CA65" alt="EJS"/>
-<img src="https://img.shields.io/badge/Bootstrap-161b22?style=flat-square&logo=bootstrap&logoColor=7952B3" alt="Bootstrap"/>
+<img src="https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=339933"/>
+<img src="https://img.shields.io/badge/Express.js-161b22?style=flat-square&logo=express&logoColor=white"/>
+<img src="https://img.shields.io/badge/MongoDB-161b22?style=flat-square&logo=mongodb&logoColor=47A248"/>
+<img src="https://img.shields.io/badge/Mongoose-161b22?style=flat-square&logo=mongoose&logoColor=880000"/>
 
-**Features**
-- Create, view, edit, and delete listings.
-- Store listing data using MongoDB and Mongoose.
-- Render dynamic pages using EJS.
-- Implement RESTful routes and server-side validation.
-- Handle errors using custom error-handling middleware.
+<br><br>
+<strong>Features</strong>
 
-<br>
+<ul>
+<li>Create, view, edit and delete listings.</li>
+<li>Store data using MongoDB.</li>
+<li>Dynamic pages using EJS.</li>
+<li>RESTful routes and validation.</li>
+</ul>
 
 <a href="https://github.com/akash007choudhary/fullstack_project_travel_verse">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-161b22?style=for-the-badge&logo=github&logoColor=white" alt="View Project Repository"/>
+<img src="https://img.shields.io/badge/VIEW_REPOSITORY-161b22?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3>🤖 AI-Powered Conversational Assistant</h3>
+
+A full-stack AI-powered application with conversational interaction and chat history management.
+
+<strong>Tech Stack</strong><br><br>
+
+<img src="https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=339933"/>
+<img src="https://img.shields.io/badge/Express.js-161b22?style=flat-square&logo=express&logoColor=white"/>
+<img src="https://img.shields.io/badge/MongoDB-161b22?style=flat-square&logo=mongodb&logoColor=47A248"/>
+<img src="https://img.shields.io/badge/OpenRouter-161b22?style=flat-square&logo=openrouter&logoColor=white"/>
+
+<br><br>
+<strong>Features</strong>
+
+<ul>
+<li>Interactive React interface.</li>
+<li>Manage conversations using unique thread IDs.</li>
+<li>REST API integration.</li>
+<li>AI responses through OpenRouter.</li>
+<li>Store conversations in MongoDB.</li>
+<li>Shared state using Context API.</li>
+</ul>
+
+<a href="https://github.com/akash007choudhary/chat-ai-full-stack">
+<img src="https://img.shields.io/badge/VIEW_REPOSITORY-161b22?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
 </tr>
 </table>
-
----
-
 <!-- ===================================================== -->
 <!--                    CURRENT FOCUS                      -->
 <!-- ===================================================== -->
